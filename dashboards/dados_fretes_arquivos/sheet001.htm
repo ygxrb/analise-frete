@@ -1,0 +1,5363 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File href="../dados_fretes.htm">
+<link rel=File-List href=filelist.xml>
+<link rel=Stylesheet href=stylesheet.css>
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+-->
+</style>
+<![if !supportTabStrip]><script language="JavaScript">
+<!--
+function fnUpdateTabs()
+ {
+  if (parent.window.g_iIEVer>=4) {
+   if (parent.document.readyState=="complete"
+    && parent.frames['frTabs'].document.readyState=="complete")
+   parent.fnSetActiveSheet(0);
+  else
+   window.setTimeout("fnUpdateTabs();",150);
+ }
+}
+
+if (window.name!="frSheet")
+ window.location.replace("../dados_fretes.htm");
+else
+ fnUpdateTabs();
+//-->
+</script>
+<![endif]>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+<table border=0 cellpadding=0 cellspacing=0 width=1302 style='border-collapse:
+ collapse;table-layout:fixed;width:977pt'>
+ <col width=96 style='mso-width-source:userset;mso-width-alt:3510;width:72pt'>
+ <col width=104 style='mso-width-source:userset;mso-width-alt:3803;width:78pt'>
+ <col width=100 style='mso-width-source:userset;mso-width-alt:3657;width:75pt'>
+ <col width=90 style='mso-width-source:userset;mso-width-alt:3291;width:68pt'>
+ <col width=83 style='mso-width-source:userset;mso-width-alt:3035;width:62pt'>
+ <col width=116 style='mso-width-source:userset;mso-width-alt:4242;width:87pt'>
+ <col width=106 style='mso-width-source:userset;mso-width-alt:3876;width:80pt'>
+ <col width=80 style='mso-width-source:userset;mso-width-alt:2925;width:60pt'>
+ <col width=101 style='mso-width-source:userset;mso-width-alt:3693;width:76pt'>
+ <col width=127 style='mso-width-source:userset;mso-width-alt:4644;width:95pt'>
+ <col width=64 style='mso-width-source:userset;mso-width-alt:2340;width:48pt'>
+ <col width=92 style='mso-width-source:userset;mso-width-alt:3364;width:69pt'>
+ <col width=143 style='mso-width-source:userset;mso-width-alt:5229;width:107pt'>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 width=96 style='height:15.0pt;width:72pt'>DATA_PEDIDO</td>
+  <td class=xl65 width=104 style='width:78pt'>DATA_COMPRA</td>
+  <td class=xl65 width=100 style='width:75pt'>SKU_PRODUTO</td>
+  <td class=xl65 width=90 style='width:68pt'>QUANTIDADE</td>
+  <td class=xl65 width=83 style='width:62pt'>VOLUME_CX</td>
+  <td class=xl65 width=116 style='width:87pt'>DATA_DESPACHO</td>
+  <td class=xl65 width=106 style='width:80pt'>DATA_ENTREGA</td>
+  <td class=xl65 width=80 style='width:60pt'>ID_SISTEMA</td>
+  <td class=xl65 width=101 style='width:76pt'>ENTREGA_DIAS</td>
+  <td class=xl65 width=127 style='width:95pt'>ESTADO_BR</td>
+  <td class=xl65 width=64 style='width:48pt'>UF</td>
+  <td class=xl65 width=92 style='width:69pt'>FRETE_CUSTO</td>
+  <td class=xl65 width=143 style='width:107pt'>FORMA_PAGAMENTO</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45292</td>
+  <td class=xl65>45292,01</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45293,71</td>
+  <td class=xl65>45297,91</td>
+  <td class=xl65>5497465418</td>
+  <td class=xl65>5,9</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>89,52</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45292,59</td>
+  <td class=xl65>45292,6</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45293,2</td>
+  <td class=xl65>45296,4</td>
+  <td class=xl65>8382092416</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>89,82</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45293,18</td>
+  <td class=xl65>45293,19</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45294,09</td>
+  <td class=xl65>45297,99</td>
+  <td class=xl65>8448554702</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>74,72</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45293,77</td>
+  <td class=xl65>45293,78</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45294,88</td>
+  <td class=xl65>45296,68</td>
+  <td class=xl65>3876959973</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>55,58</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45294,36</td>
+  <td class=xl65>45294,37</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45296,07</td>
+  <td class=xl65>45297,97</td>
+  <td class=xl65>3352918528</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>55,89</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45294,95</td>
+  <td class=xl65>45294,96</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45296,06</td>
+  <td class=xl65>45298,66</td>
+  <td class=xl65>3905370274</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>55,14</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45295,54</td>
+  <td class=xl65>45295,55</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45296,55</td>
+  <td class=xl65>45301,15</td>
+  <td class=xl65>9147606804</td>
+  <td class=xl65>5,6</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>88,07</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45296,13</td>
+  <td class=xl65>45296,14</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45297,44</td>
+  <td class=xl65>45300,04</td>
+  <td class=xl65>7452697670</td>
+  <td class=xl65>3,9</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>67,19</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45296,72</td>
+  <td class=xl65>45296,73</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45298,73</td>
+  <td class=xl65>45299,63</td>
+  <td class=xl65>5116091015</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>36,09</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45297,31</td>
+  <td class=xl65>45298,36</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45299,56</td>
+  <td class=xl65>45303,86</td>
+  <td class=xl65>1405276401</td>
+  <td class=xl65>5,5</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>86,35</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45297,9</td>
+  <td class=xl65>45298,95</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45300,95</td>
+  <td class=xl65>45303,65</td>
+  <td class=xl65>6214804465</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>88,57</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45298,49</td>
+  <td class=xl65>45299,54</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45300,44</td>
+  <td class=xl65>45303,14</td>
+  <td class=xl65>4583798572</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>72,83</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45299,08</td>
+  <td class=xl65>45300,13</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45301,63</td>
+  <td class=xl65>45304,13</td>
+  <td class=xl65>3219390226</td>
+  <td class=xl65>4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>56,19</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45299,67</td>
+  <td class=xl65>45300,72</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45301,52</td>
+  <td class=xl65>45303,72</td>
+  <td class=xl65>6582661975</td>
+  <td class=xl65>3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>55,67</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45300,26</td>
+  <td class=xl65>45301,31</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>3</td>
+  <td class=xl65>6</td>
+  <td class=xl65>45302,71</td>
+  <td class=xl65>45304,31</td>
+  <td class=xl65>6992578163</td>
+  <td class=xl65>3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>58,32</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45300,85</td>
+  <td class=xl65>45301,9</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45303,4</td>
+  <td class=xl65>45306,3</td>
+  <td class=xl65>5213482739</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>85,38</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45301,44</td>
+  <td class=xl65>45302,49</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45304,19</td>
+  <td class=xl65>45306,89</td>
+  <td class=xl65>5694300615</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>65,92</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45302,03</td>
+  <td class=xl65>45303,08</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45304,68</td>
+  <td class=xl65>45306,88</td>
+  <td class=xl65>2561320711</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>36,84</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45302,62</td>
+  <td class=xl65>45302,633</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45304,633</td>
+  <td class=xl65>45307,633</td>
+  <td class=xl65>6669914236</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>86,78</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45303,21</td>
+  <td class=xl65>45303,223</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45304,623</td>
+  <td class=xl65>45307,023</td>
+  <td class=xl65>2289291619</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>89,58</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45303,8</td>
+  <td class=xl65>45303,813</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45304,513</td>
+  <td class=xl65>45307,813</td>
+  <td class=xl65>1542261826</td>
+  <td class=xl65>4</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>74,43</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45304,39</td>
+  <td class=xl65>45304,403</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45304,903</td>
+  <td class=xl65>45307,703</td>
+  <td class=xl65>6073035948</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>59,08</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45304,98</td>
+  <td class=xl65>45304,993</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45306,793</td>
+  <td class=xl65>45307,993</td>
+  <td class=xl65>8929464509</td>
+  <td class=xl65>3</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>55,65</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45305,57</td>
+  <td class=xl65>45305,583</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>3</td>
+  <td class=xl65>9</td>
+  <td class=xl65>45307,483</td>
+  <td class=xl65>45309,083</td>
+  <td class=xl65>6284065717</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>55,04</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45306,16</td>
+  <td class=xl65>45306,173</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45308,073</td>
+  <td class=xl65>45311,873</td>
+  <td class=xl65>4970981279</td>
+  <td class=xl65>5,7</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>86,22</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45306,75</td>
+  <td class=xl65>45306,763</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45308,063</td>
+  <td class=xl65>45311,363</td>
+  <td class=xl65>8150928119</td>
+  <td class=xl65>4,6</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>67,57</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45307,34</td>
+  <td class=xl65>45307,353</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45309,153</td>
+  <td class=xl65>45309,553</td>
+  <td class=xl65>1940266364</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>37,76</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45307,93</td>
+  <td class=xl65>45307,94</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45309,64</td>
+  <td class=xl65>45313,34</td>
+  <td class=xl65>4259004457</td>
+  <td class=xl65>5,4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>89,13</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45308,52</td>
+  <td class=xl65>45308,53</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45309,13</td>
+  <td class=xl65>45312,23</td>
+  <td class=xl65>1309784750</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>87,85</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45309,11</td>
+  <td class=xl65>45309,12</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45310,42</td>
+  <td class=xl65>45313,62</td>
+  <td class=xl65>8865949932</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>72,67</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45309,7</td>
+  <td class=xl65>45309,71</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45310,51</td>
+  <td class=xl65>45311,71</td>
+  <td class=xl65>5669574550</td>
+  <td class=xl65>2</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>55,84</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45310,29</td>
+  <td class=xl65>45310,3</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45311,1</td>
+  <td class=xl65>45314</td>
+  <td class=xl65>4620044376</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>58,49</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45310,88</td>
+  <td class=xl65>45310,89</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45311,79</td>
+  <td class=xl65>45313,59</td>
+  <td class=xl65>6865197371</td>
+  <td class=xl65>2,7</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>59,54</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45311,47</td>
+  <td class=xl65>45311,48</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45312,18</td>
+  <td class=xl65>45315,88</td>
+  <td class=xl65>5086884077</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>88,19</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45312,06</td>
+  <td class=xl65>45312,07</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45313,47</td>
+  <td class=xl65>45316,97</td>
+  <td class=xl65>1845455116</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>68,84</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45312,65</td>
+  <td class=xl65>45312,66</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45314,26</td>
+  <td class=xl65>45315,26</td>
+  <td class=xl65>4740147999</td>
+  <td class=xl65>2,6</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>38,62</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45313,24</td>
+  <td class=xl65>45314,29</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45315,29</td>
+  <td class=xl65>45319,19</td>
+  <td class=xl65>4190662836</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>89,49</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45313,83</td>
+  <td class=xl65>45314,88</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45316,38</td>
+  <td class=xl65>45319,38</td>
+  <td class=xl65>6964047142</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>86,22</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45314,42</td>
+  <td class=xl65>45315,47</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45316,37</td>
+  <td class=xl65>45318,77</td>
+  <td class=xl65>4947258161</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>73,21</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45315,01</td>
+  <td class=xl65>45316,06</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45316,56</td>
+  <td class=xl65>45320,06</td>
+  <td class=xl65>4104439028</td>
+  <td class=xl65>4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>55,79</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45315,6</td>
+  <td class=xl65>45316,65</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>4</td>
+  <td class=xl65>8</td>
+  <td class=xl65>45318,45</td>
+  <td class=xl65>45318,85</td>
+  <td class=xl65>8981888841</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>58,73</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45316,19</td>
+  <td class=xl65>45317,24</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45318,94</td>
+  <td class=xl65>45320,24</td>
+  <td class=xl65>4198480153</td>
+  <td class=xl65>3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>56,03</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45316,78</td>
+  <td class=xl65>45317,83</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45318,43</td>
+  <td class=xl65>45322,63</td>
+  <td class=xl65>1621618196</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>88,47</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45317,37</td>
+  <td class=xl65>45318,42</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45319,62</td>
+  <td class=xl65>45321,52</td>
+  <td class=xl65>4758731698</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>66,79</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45317,96</td>
+  <td class=xl65>45319,01</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45319,71</td>
+  <td class=xl65>45321,21</td>
+  <td class=xl65>6109492862</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>37,68</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45318,55</td>
+  <td class=xl65>45318,563</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45319,763</td>
+  <td class=xl65>45323,363</td>
+  <td class=xl65>5210117131</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>86,99</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45319,14</td>
+  <td class=xl65>45319,153</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45320,853</td>
+  <td class=xl65>45323,853</td>
+  <td class=xl65>8703334489</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>86,61</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45319,73</td>
+  <td class=xl65>45319,743</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45320,543</td>
+  <td class=xl65>45323,643</td>
+  <td class=xl65>4311760844</td>
+  <td class=xl65>3,9</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>73,77</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45320,32</td>
+  <td class=xl65>45320,333</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45322,333</td>
+  <td class=xl65>45323,733</td>
+  <td class=xl65>5676950282</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>55,88</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45320,91</td>
+  <td class=xl65>45320,923</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45322,723</td>
+  <td class=xl65>45324,523</td>
+  <td class=xl65>4015331958</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>56,64</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45321,5</td>
+  <td class=xl65>45321,513</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45323,313</td>
+  <td class=xl65>45324,813</td>
+  <td class=xl65>2460020062</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>55,73</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45322,09</td>
+  <td class=xl65>45322,103</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45323,403</td>
+  <td class=xl65>45327,703</td>
+  <td class=xl65>8631906547</td>
+  <td class=xl65>5,6</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>88,12</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45322,68</td>
+  <td class=xl65>45322,693</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45324,693</td>
+  <td class=xl65>45326,793</td>
+  <td class=xl65>8791681735</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>67,17</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45323,27</td>
+  <td class=xl65>45323,283</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>3</td>
+  <td class=xl65>9</td>
+  <td class=xl65>45323,783</td>
+  <td class=xl65>45325,483</td>
+  <td class=xl65>8819342121</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>35,87</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45323,86</td>
+  <td class=xl65>45323,87</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>4</td>
+  <td class=xl65>8</td>
+  <td class=xl65>45324,97</td>
+  <td class=xl65>45328,37</td>
+  <td class=xl65>8115703617</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>89,49</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45324,45</td>
+  <td class=xl65>45324,46</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45326,26</td>
+  <td class=xl65>45327,56</td>
+  <td class=xl65>7361031103</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>87,56</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45325,04</td>
+  <td class=xl65>45325,05</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45325,65</td>
+  <td class=xl65>45329,15</td>
+  <td class=xl65>6372645224</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>72,17</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45325,63</td>
+  <td class=xl65>45325,64</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45326,64</td>
+  <td class=xl65>45328,94</td>
+  <td class=xl65>3152170968</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>57,19</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45326,22</td>
+  <td class=xl65>45326,23</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45326,93</td>
+  <td class=xl65>45329,23</td>
+  <td class=xl65>1282697225</td>
+  <td class=xl65>3</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>56,99</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45326,81</td>
+  <td class=xl65>45326,82</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45327,72</td>
+  <td class=xl65>45329,72</td>
+  <td class=xl65>9166022567</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>56,08</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45327,4</td>
+  <td class=xl65>45327,41</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45328,01</td>
+  <td class=xl65>45333,21</td>
+  <td class=xl65>9861290334</td>
+  <td class=xl65>5,8</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>86,71</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45327,99</td>
+  <td class=xl65>45328</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45329,1</td>
+  <td class=xl65>45331,6</td>
+  <td class=xl65>6478152088</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>67,67</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45328,58</td>
+  <td class=xl65>45328,59</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45330,59</td>
+  <td class=xl65>45330,89</td>
+  <td class=xl65>7027653157</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>38,84</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45329,17</td>
+  <td class=xl65>45330,22</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45331,72</td>
+  <td class=xl65>45334,72</td>
+  <td class=xl65>2248446945</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>88,13</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45329,76</td>
+  <td class=xl65>45330,81</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45331,51</td>
+  <td class=xl65>45334,71</td>
+  <td class=xl65>2089045196</td>
+  <td class=xl65>3,9</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>87,91</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45330,35</td>
+  <td class=xl65>45331,4</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>3</td>
+  <td class=xl65>9</td>
+  <td class=xl65>45331,9</td>
+  <td class=xl65>45336,4</td>
+  <td class=xl65>1239427383</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>71,66</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45330,94</td>
+  <td class=xl65>45331,99</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45333,09</td>
+  <td class=xl65>45335,09</td>
+  <td class=xl65>8121092015</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>58,86</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45331,53</td>
+  <td class=xl65>45332,58</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45333,38</td>
+  <td class=xl65>45334,58</td>
+  <td class=xl65>4793749623</td>
+  <td class=xl65>2</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>59,04</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45332,12</td>
+  <td class=xl65>45333,17</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45333,67</td>
+  <td class=xl65>45336,37</td>
+  <td class=xl65>2493635003</td>
+  <td class=xl65>3,2</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>58,29</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45332,71</td>
+  <td class=xl65>45333,76</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45334,66</td>
+  <td class=xl65>45338,26</td>
+  <td class=xl65>8832323396</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>88,7</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45333,3</td>
+  <td class=xl65>45334,35</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45334,85</td>
+  <td class=xl65>45338,15</td>
+  <td class=xl65>8586588860</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>69,55</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45333,89</td>
+  <td class=xl65>45334,94</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45336,24</td>
+  <td class=xl65>45336,94</td>
+  <td class=xl65>3240574435</td>
+  <td class=xl65>2</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>39,3</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45334,48</td>
+  <td class=xl65>45334,493</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45336,093</td>
+  <td class=xl65>45338,793</td>
+  <td class=xl65>5622840572</td>
+  <td class=xl65>4,3</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>89,93</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45335,07</td>
+  <td class=xl65>45335,083</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45335,583</td>
+  <td class=xl65>45338,683</td>
+  <td class=xl65>1897029061</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>87,39</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45335,66</td>
+  <td class=xl65>45335,673</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45336,373</td>
+  <td class=xl65>45338,773</td>
+  <td class=xl65>2961650227</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>70,22</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45336,25</td>
+  <td class=xl65>45336,263</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45337,463</td>
+  <td class=xl65>45339,463</td>
+  <td class=xl65>2772668554</td>
+  <td class=xl65>3,2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>56,79</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45336,84</td>
+  <td class=xl65>45336,853</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45338,553</td>
+  <td class=xl65>45340,653</td>
+  <td class=xl65>1111472974</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>57,81</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45337,43</td>
+  <td class=xl65>45337,443</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45338,443</td>
+  <td class=xl65>45339,443</td>
+  <td class=xl65>1187737528</td>
+  <td class=xl65>2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>58,81</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45338,02</td>
+  <td class=xl65>45338,033</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45338,533</td>
+  <td class=xl65>45343,533</td>
+  <td class=xl65>7106954707</td>
+  <td class=xl65>5,5</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>87,39</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45338,61</td>
+  <td class=xl65>45338,623</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>4</td>
+  <td class=xl65>12</td>
+  <td class=xl65>45340,323</td>
+  <td class=xl65>45342,123</td>
+  <td class=xl65>7350931824</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>68,69</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45339,2</td>
+  <td class=xl65>45339,213</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45340,113</td>
+  <td class=xl65>45341,013</td>
+  <td class=xl65>5509092904</td>
+  <td class=xl65>1,8</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>35,84</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45339,79</td>
+  <td class=xl65>45339,8</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45341,6</td>
+  <td class=xl65>45345,6</td>
+  <td class=xl65>5094220424</td>
+  <td class=xl65>5,8</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>85,73</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45340,38</td>
+  <td class=xl65>45340,39</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45342,09</td>
+  <td class=xl65>45343,59</td>
+  <td class=xl65>7027672547</td>
+  <td class=xl65>3,2</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>87,92</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45340,97</td>
+  <td class=xl65>45340,98</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45342,68</td>
+  <td class=xl65>45344,78</td>
+  <td class=xl65>8579427422</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>71,74</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45341,56</td>
+  <td class=xl65>45341,57</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45343,07</td>
+  <td class=xl65>45343,87</td>
+  <td class=xl65>5759666619</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>58,41</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45342,15</td>
+  <td class=xl65>45342,16</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45343,86</td>
+  <td class=xl65>45344,46</td>
+  <td class=xl65>5089577456</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>59,86</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45342,74</td>
+  <td class=xl65>45342,75</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45343,55</td>
+  <td class=xl65>45346,45</td>
+  <td class=xl65>6216484758</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>55,55</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45343,33</td>
+  <td class=xl65>45343,34</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45344,54</td>
+  <td class=xl65>45349,24</td>
+  <td class=xl65>7095468724</td>
+  <td class=xl65>5,9</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>89,75</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45343,92</td>
+  <td class=xl65>45343,93</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45345,23</td>
+  <td class=xl65>45348,63</td>
+  <td class=xl65>4069263332</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>66,61</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45344,51</td>
+  <td class=xl65>45344,52</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45345,02</td>
+  <td class=xl65>45346,62</td>
+  <td class=xl65>4427024468</td>
+  <td class=xl65>2,1</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>39,72</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45345,1</td>
+  <td class=xl65>45346,15</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45347,75</td>
+  <td class=xl65>45351,55</td>
+  <td class=xl65>3548559539</td>
+  <td class=xl65>5,4</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>88,96</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45345,69</td>
+  <td class=xl65>45346,74</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45348,34</td>
+  <td class=xl65>45351,34</td>
+  <td class=xl65>7281768434</td>
+  <td class=xl65>4,6</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>88,2</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45346,28</td>
+  <td class=xl65>45347,33</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45348,83</td>
+  <td class=xl65>45352,03</td>
+  <td class=xl65>9697483868</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>72,91</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45346,87</td>
+  <td class=xl65>45347,92</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45349,42</td>
+  <td class=xl65>45350,02</td>
+  <td class=xl65>8127698563</td>
+  <td class=xl65>2,1</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>58,98</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45347,46</td>
+  <td class=xl65>45348,51</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45349,51</td>
+  <td class=xl65>45351,11</td>
+  <td class=xl65>7976388040</td>
+  <td class=xl65>2,6</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>59,85</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45348,05</td>
+  <td class=xl65>45349,1</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45350,8</td>
+  <td class=xl65>45351,2</td>
+  <td class=xl65>3024890684</td>
+  <td class=xl65>2,1</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>55,31</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45348,64</td>
+  <td class=xl65>45349,69</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45351,39</td>
+  <td class=xl65>45353,79</td>
+  <td class=xl65>8409341057</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>87,2</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45349,23</td>
+  <td class=xl65>45350,28</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45352,28</td>
+  <td class=xl65>45353,58</td>
+  <td class=xl65>2243182044</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>69,63</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45349,82</td>
+  <td class=xl65>45350,87</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45352,17</td>
+  <td class=xl65>45353,47</td>
+  <td class=xl65>3615714582</td>
+  <td class=xl65>2,6</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>35,2</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45350,41</td>
+  <td class=xl65>45350,423</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45351,123</td>
+  <td class=xl65>45355,123</td>
+  <td class=xl65>5580509546</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>85,88</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45351</td>
+  <td class=xl65>45351,013</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45351,513</td>
+  <td class=xl65>45356,013</td>
+  <td class=xl65>9433054168</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>85,56</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45351,59</td>
+  <td class=xl65>45351,603</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45353,603</td>
+  <td class=xl65>45355,003</td>
+  <td class=xl65>1597454084</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>70,89</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45352,18</td>
+  <td class=xl65>45352,193</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45353,593</td>
+  <td class=xl65>45355,193</td>
+  <td class=xl65>7192206430</td>
+  <td class=xl65>3</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>55,32</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45352,77</td>
+  <td class=xl65>45352,783</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>3</td>
+  <td class=xl65>6</td>
+  <td class=xl65>45353,983</td>
+  <td class=xl65>45356,483</td>
+  <td class=xl65>8484529175</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>57,97</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45353,36</td>
+  <td class=xl65>45353,373</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45355,273</td>
+  <td class=xl65>45355,473</td>
+  <td class=xl65>6296350967</td>
+  <td class=xl65>2,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>59,14</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45353,95</td>
+  <td class=xl65>45353,963</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45354,663</td>
+  <td class=xl65>45358,063</td>
+  <td class=xl65>3066879491</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>85,81</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45354,54</td>
+  <td class=xl65>45354,553</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45356,353</td>
+  <td class=xl65>45359,153</td>
+  <td class=xl65>9429909289</td>
+  <td class=xl65>4,6</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>66,58</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45355,13</td>
+  <td class=xl65>45355,143</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45356,843</td>
+  <td class=xl65>45358,643</td>
+  <td class=xl65>6936981196</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>35,17</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45355,72</td>
+  <td class=xl65>45355,73</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45357,23</td>
+  <td class=xl65>45360,23</td>
+  <td class=xl65>4410320775</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>87,17</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45356,31</td>
+  <td class=xl65>45356,32</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45357,02</td>
+  <td class=xl65>45359,62</td>
+  <td class=xl65>8419975251</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>88,95</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45356,9</td>
+  <td class=xl65>45356,91</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45358,81</td>
+  <td class=xl65>45361,71</td>
+  <td class=xl65>2510848914</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>74,64</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45357,49</td>
+  <td class=xl65>45357,5</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45358,6</td>
+  <td class=xl65>45360,4</td>
+  <td class=xl65>1504670103</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>58,46</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45358,08</td>
+  <td class=xl65>45358,09</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45359,69</td>
+  <td class=xl65>45362,09</td>
+  <td class=xl65>9174448560</td>
+  <td class=xl65>4</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>59,9</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45358,67</td>
+  <td class=xl65>45358,68</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45360,68</td>
+  <td class=xl65>45360,88</td>
+  <td class=xl65>6731309548</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>56,74</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45359,26</td>
+  <td class=xl65>45359,27</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45359,97</td>
+  <td class=xl65>45365,07</td>
+  <td class=xl65>6215584287</td>
+  <td class=xl65>5,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>86,2</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45359,85</td>
+  <td class=xl65>45359,86</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45360,56</td>
+  <td class=xl65>45363,66</td>
+  <td class=xl65>5831207378</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>65,36</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45360,44</td>
+  <td class=xl65>45360,45</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45361,45</td>
+  <td class=xl65>45362,45</td>
+  <td class=xl65>1233668016</td>
+  <td class=xl65>2</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>39,32</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45361,03</td>
+  <td class=xl65>45362,08</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45364,08</td>
+  <td class=xl65>45366,88</td>
+  <td class=xl65>2651709116</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>85,47</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45361,62</td>
+  <td class=xl65>45362,67</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45364,47</td>
+  <td class=xl65>45366,47</td>
+  <td class=xl65>6382655062</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>86,97</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45362,21</td>
+  <td class=xl65>45363,26</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45363,76</td>
+  <td class=xl65>45366,36</td>
+  <td class=xl65>1278681067</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>72,65</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45362,8</td>
+  <td class=xl65>45363,85</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45364,85</td>
+  <td class=xl65>45367,15</td>
+  <td class=xl65>9030305188</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>57,79</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45363,39</td>
+  <td class=xl65>45364,44</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45365,44</td>
+  <td class=xl65>45366,44</td>
+  <td class=xl65>4537689551</td>
+  <td class=xl65>2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>59,47</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45363,98</td>
+  <td class=xl65>45365,03</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45365,63</td>
+  <td class=xl65>45368,93</td>
+  <td class=xl65>6680280089</td>
+  <td class=xl65>3,9</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>56,75</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45364,57</td>
+  <td class=xl65>45365,62</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45366,42</td>
+  <td class=xl65>45371,22</td>
+  <td class=xl65>3488961011</td>
+  <td class=xl65>5,6</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>88,91</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45365,16</td>
+  <td class=xl65>45366,21</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45366,91</td>
+  <td class=xl65>45370,31</td>
+  <td class=xl65>2609476990</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>68,31</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45365,75</td>
+  <td class=xl65>45366,8</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45367,3</td>
+  <td class=xl65>45367,8</td>
+  <td class=xl65>8597393617</td>
+  <td class=xl65>1</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>39,35</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45366,34</td>
+  <td class=xl65>45366,353</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45367,853</td>
+  <td class=xl65>45370,453</td>
+  <td class=xl65>8296537891</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>85,45</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45366,93</td>
+  <td class=xl65>45366,943</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45367,943</td>
+  <td class=xl65>45371,943</td>
+  <td class=xl65>8524491750</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>87,42</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45367,52</td>
+  <td class=xl65>45367,533</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45369,533</td>
+  <td class=xl65>45370,933</td>
+  <td class=xl65>4355412892</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>71,65</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45368,11</td>
+  <td class=xl65>45368,123</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45368,723</td>
+  <td class=xl65>45370,423</td>
+  <td class=xl65>7991715591</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>57,91</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45368,7</td>
+  <td class=xl65>45368,713</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45370,513</td>
+  <td class=xl65>45371,013</td>
+  <td class=xl65>5016547604</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>58,35</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45369,29</td>
+  <td class=xl65>45369,303</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45370,303</td>
+  <td class=xl65>45371,903</td>
+  <td class=xl65>9025978024</td>
+  <td class=xl65>2,6</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>56,12</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45369,88</td>
+  <td class=xl65>45369,893</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>4</td>
+  <td class=xl65>8</td>
+  <td class=xl65>45371,793</td>
+  <td class=xl65>45375,493</td>
+  <td class=xl65>2947983134</td>
+  <td class=xl65>5,6</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>85,54</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45370,47</td>
+  <td class=xl65>45370,483</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45371,983</td>
+  <td class=xl65>45375,483</td>
+  <td class=xl65>7851585450</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>67,96</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45371,06</td>
+  <td class=xl65>45371,073</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>4</td>
+  <td class=xl65>8</td>
+  <td class=xl65>45372,773</td>
+  <td class=xl65>45373,573</td>
+  <td class=xl65>3084953510</td>
+  <td class=xl65>2,5</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>35,83</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45371,65</td>
+  <td class=xl65>45371,66</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45373,36</td>
+  <td class=xl65>45377,06</td>
+  <td class=xl65>6793871915</td>
+  <td class=xl65>5,4</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>87,73</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45372,24</td>
+  <td class=xl65>45372,25</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45372,85</td>
+  <td class=xl65>45375,35</td>
+  <td class=xl65>4108106749</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>86,31</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45372,83</td>
+  <td class=xl65>45372,84</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45374,04</td>
+  <td class=xl65>45377,14</td>
+  <td class=xl65>6447868513</td>
+  <td class=xl65>4,3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>72,02</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45373,42</td>
+  <td class=xl65>45373,43</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45374,53</td>
+  <td class=xl65>45377,43</td>
+  <td class=xl65>1156919313</td>
+  <td class=xl65>4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>57,85</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45374,01</td>
+  <td class=xl65>45374,02</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45375,22</td>
+  <td class=xl65>45377,02</td>
+  <td class=xl65>6422375874</td>
+  <td class=xl65>3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>56,75</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45374,6</td>
+  <td class=xl65>45374,61</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45376,51</td>
+  <td class=xl65>45377,61</td>
+  <td class=xl65>7312913768</td>
+  <td class=xl65>3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>55,54</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45375,19</td>
+  <td class=xl65>45375,2</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45376,9</td>
+  <td class=xl65>45380,7</td>
+  <td class=xl65>8684573575</td>
+  <td class=xl65>5,5</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>88,68</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45375,78</td>
+  <td class=xl65>45375,79</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45377,19</td>
+  <td class=xl65>45379,49</td>
+  <td class=xl65>1089620507</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>69,16</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45376,37</td>
+  <td class=xl65>45376,38</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45378,28</td>
+  <td class=xl65>45378,78</td>
+  <td class=xl65>6208164673</td>
+  <td class=xl65>2,4</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>36,81</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45376,96</td>
+  <td class=xl65>45378,01</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45378,51</td>
+  <td class=xl65>45382,31</td>
+  <td class=xl65>2118059695</td>
+  <td class=xl65>4,3</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>86,86</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45377,55</td>
+  <td class=xl65>45378,6</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45379,8</td>
+  <td class=xl65>45383,3</td>
+  <td class=xl65>5216234772</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>89,89</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45378,14</td>
+  <td class=xl65>45379,19</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45380,39</td>
+  <td class=xl65>45382,99</td>
+  <td class=xl65>3915205881</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>73,69</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45378,73</td>
+  <td class=xl65>45379,78</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45380,88</td>
+  <td class=xl65>45383,48</td>
+  <td class=xl65>1811057413</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>57,73</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45379,32</td>
+  <td class=xl65>45380,37</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45382,27</td>
+  <td class=xl65>45384,37</td>
+  <td class=xl65>3325367037</td>
+  <td class=xl65>4</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>56,57</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45379,91</td>
+  <td class=xl65>45380,96</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45381,86</td>
+  <td class=xl65>45384,76</td>
+  <td class=xl65>3669682673</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>57,86</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45380,5</td>
+  <td class=xl65>45381,55</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45382,05</td>
+  <td class=xl65>45386,65</td>
+  <td class=xl65>1998718282</td>
+  <td class=xl65>5,1</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>89,64</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45381,09</td>
+  <td class=xl65>45382,14</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45383,04</td>
+  <td class=xl65>45385,94</td>
+  <td class=xl65>7263212362</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>69,28</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45381,68</td>
+  <td class=xl65>45382,73</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45384,23</td>
+  <td class=xl65>45384,93</td>
+  <td class=xl65>1565012921</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>35,44</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45382,27</td>
+  <td class=xl65>45382,283</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45384,083</td>
+  <td class=xl65>45387,883</td>
+  <td class=xl65>6694592378</td>
+  <td class=xl65>5,6</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>85,91</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45382,86</td>
+  <td class=xl65>45382,873</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>3</td>
+  <td class=xl65>9</td>
+  <td class=xl65>45383,473</td>
+  <td class=xl65>45387,773</td>
+  <td class=xl65>8326486112</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>89,18</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45383,45</td>
+  <td class=xl65>45383,463</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45384,563</td>
+  <td class=xl65>45387,163</td>
+  <td class=xl65>4833484838</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>71,22</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45384,04</td>
+  <td class=xl65>45384,053</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>5</td>
+  <td class=xl65>10</td>
+  <td class=xl65>45385,253</td>
+  <td class=xl65>45387,353</td>
+  <td class=xl65>8201735806</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>56,97</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45384,63</td>
+  <td class=xl65>45384,643</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45385,443</td>
+  <td class=xl65>45386,943</td>
+  <td class=xl65>2319861196</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>56,69</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45385,22</td>
+  <td class=xl65>45385,233</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45385,833</td>
+  <td class=xl65>45387,633</td>
+  <td class=xl65>4728835239</td>
+  <td class=xl65>2,4</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>58,01</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45385,81</td>
+  <td class=xl65>45385,823</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45387,723</td>
+  <td class=xl65>45390,823</td>
+  <td class=xl65>9839695434</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>89,6</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45386,4</td>
+  <td class=xl65>45386,413</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45387,513</td>
+  <td class=xl65>45390,813</td>
+  <td class=xl65>7878724127</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>65,06</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45386,99</td>
+  <td class=xl65>45387,003</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45388,903</td>
+  <td class=xl65>45389,803</td>
+  <td class=xl65>4826868965</td>
+  <td class=xl65>2,8</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>35,95</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45387,58</td>
+  <td class=xl65>45387,59</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45388,99</td>
+  <td class=xl65>45391,99</td>
+  <td class=xl65>7409853376</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>88,1</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45388,17</td>
+  <td class=xl65>45388,18</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45389,08</td>
+  <td class=xl65>45392,08</td>
+  <td class=xl65>2013640748</td>
+  <td class=xl65>3,9</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>86,05</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45388,76</td>
+  <td class=xl65>45388,77</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45390,67</td>
+  <td class=xl65>45392,47</td>
+  <td class=xl65>2804204689</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>70,3</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45389,35</td>
+  <td class=xl65>45389,36</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45389,96</td>
+  <td class=xl65>45391,56</td>
+  <td class=xl65>4403453658</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>58,45</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45389,94</td>
+  <td class=xl65>45389,95</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45390,65</td>
+  <td class=xl65>45393,35</td>
+  <td class=xl65>9622443888</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>56,54</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45390,53</td>
+  <td class=xl65>45390,54</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45391,84</td>
+  <td class=xl65>45394,04</td>
+  <td class=xl65>6101680062</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>57,36</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45391,12</td>
+  <td class=xl65>45391,13</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45392,53</td>
+  <td class=xl65>45395,93</td>
+  <td class=xl65>3226652012</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>89,68</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45391,71</td>
+  <td class=xl65>45391,72</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45392,32</td>
+  <td class=xl65>45395,92</td>
+  <td class=xl65>2234400131</td>
+  <td class=xl65>4,2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>65,36</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45392,3</td>
+  <td class=xl65>45392,31</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45392,81</td>
+  <td class=xl65>45394,21</td>
+  <td class=xl65>6269196996</td>
+  <td class=xl65>1,9</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>38,96</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45392,89</td>
+  <td class=xl65>45393,94</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45394,84</td>
+  <td class=xl65>45399,94</td>
+  <td class=xl65>7241398772</td>
+  <td class=xl65>6</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>89,92</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45393,48</td>
+  <td class=xl65>45394,53</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45396,33</td>
+  <td class=xl65>45397,93</td>
+  <td class=xl65>5562105838</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>89,89</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45394,07</td>
+  <td class=xl65>45395,12</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45396,02</td>
+  <td class=xl65>45398,32</td>
+  <td class=xl65>4115514124</td>
+  <td class=xl65>3,2</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>71,06</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45394,66</td>
+  <td class=xl65>45395,71</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45396,81</td>
+  <td class=xl65>45399,51</td>
+  <td class=xl65>6813733047</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>58,69</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45395,25</td>
+  <td class=xl65>45396,3</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45398,1</td>
+  <td class=xl65>45399,7</td>
+  <td class=xl65>8036845498</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>56,09</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45395,84</td>
+  <td class=xl65>45396,89</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45397,89</td>
+  <td class=xl65>45399,59</td>
+  <td class=xl65>8995020111</td>
+  <td class=xl65>2,7</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>58,06</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45396,43</td>
+  <td class=xl65>45397,48</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45399,18</td>
+  <td class=xl65>45402,58</td>
+  <td class=xl65>4061721450</td>
+  <td class=xl65>5,1</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>89,92</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45397,02</td>
+  <td class=xl65>45398,07</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45399,67</td>
+  <td class=xl65>45403,07</td>
+  <td class=xl65>6726922882</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>68,05</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45397,61</td>
+  <td class=xl65>45398,66</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>3</td>
+  <td class=xl65>6</td>
+  <td class=xl65>45399,76</td>
+  <td class=xl65>45401,16</td>
+  <td class=xl65>8095387680</td>
+  <td class=xl65>2,5</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>36,49</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45398,2</td>
+  <td class=xl65>45398,213</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45400,213</td>
+  <td class=xl65>45402,813</td>
+  <td class=xl65>9021755750</td>
+  <td class=xl65>4,6</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>88,85</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45398,79</td>
+  <td class=xl65>45398,803</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45399,803</td>
+  <td class=xl65>45403,103</td>
+  <td class=xl65>9765063211</td>
+  <td class=xl65>4,3</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>85,12</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45399,38</td>
+  <td class=xl65>45399,393</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45399,993</td>
+  <td class=xl65>45403,693</td>
+  <td class=xl65>2960243192</td>
+  <td class=xl65>4,3</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>70,75</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45399,97</td>
+  <td class=xl65>45399,983</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45401,683</td>
+  <td class=xl65>45403,583</td>
+  <td class=xl65>7909184899</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>57,19</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45400,56</td>
+  <td class=xl65>45400,573</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45402,373</td>
+  <td class=xl65>45403,273</td>
+  <td class=xl65>5026839501</td>
+  <td class=xl65>2,7</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>56,18</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45401,15</td>
+  <td class=xl65>45401,163</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45401,963</td>
+  <td class=xl65>45403,763</td>
+  <td class=xl65>5125360310</td>
+  <td class=xl65>2,6</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>56,45</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45401,74</td>
+  <td class=xl65>45401,753</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45402,453</td>
+  <td class=xl65>45406,253</td>
+  <td class=xl65>8971974972</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>85,3</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45402,33</td>
+  <td class=xl65>45402,343</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45403,543</td>
+  <td class=xl65>45405,843</td>
+  <td class=xl65>4864688212</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>66,83</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45402,92</td>
+  <td class=xl65>45402,933</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45403,633</td>
+  <td class=xl65>45406,733</td>
+  <td class=xl65>6470283274</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>35,99</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45403,51</td>
+  <td class=xl65>45403,52</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45404,72</td>
+  <td class=xl65>45409,52</td>
+  <td class=xl65>3298244996</td>
+  <td class=xl65>6</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>86,49</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45404,1</td>
+  <td class=xl65>45404,11</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45404,61</td>
+  <td class=xl65>45409,11</td>
+  <td class=xl65>6555858577</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>86,64</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45404,69</td>
+  <td class=xl65>45404,7</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45406,2</td>
+  <td class=xl65>45407,8</td>
+  <td class=xl65>7503940244</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>70,73</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45405,28</td>
+  <td class=xl65>45405,29</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45406,79</td>
+  <td class=xl65>45409,29</td>
+  <td class=xl65>7283210685</td>
+  <td class=xl65>4</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>56,46</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45405,87</td>
+  <td class=xl65>45405,88</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45407,58</td>
+  <td class=xl65>45409,48</td>
+  <td class=xl65>4297626220</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>57,28</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45406,46</td>
+  <td class=xl65>45406,47</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45407,77</td>
+  <td class=xl65>45408,57</td>
+  <td class=xl65>4838432146</td>
+  <td class=xl65>2,1</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>56,64</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45407,05</td>
+  <td class=xl65>45407,06</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45408,66</td>
+  <td class=xl65>45412,96</td>
+  <td class=xl65>8632578864</td>
+  <td class=xl65>5,9</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>87,6</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45407,64</td>
+  <td class=xl65>45407,65</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45409,55</td>
+  <td class=xl65>45411,25</td>
+  <td class=xl65>2763078060</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>69,09</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45408,23</td>
+  <td class=xl65>45408,24</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45409,14</td>
+  <td class=xl65>45411,64</td>
+  <td class=xl65>5346631585</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>36,75</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45408,82</td>
+  <td class=xl65>45409,87</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45410,87</td>
+  <td class=xl65>45414,57</td>
+  <td class=xl65>8461828628</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>85,03</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45409,41</td>
+  <td class=xl65>45410,46</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45411,36</td>
+  <td class=xl65>45413,76</td>
+  <td class=xl65>7246208785</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>89</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45410</td>
+  <td class=xl65>45411,05</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45412,05</td>
+  <td class=xl65>45414,65</td>
+  <td class=xl65>6051081926</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>73,68</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45410,59</td>
+  <td class=xl65>45411,64</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45412,24</td>
+  <td class=xl65>45414,84</td>
+  <td class=xl65>5686067595</td>
+  <td class=xl65>3,2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>56,74</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45411,18</td>
+  <td class=xl65>45412,23</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45413,13</td>
+  <td class=xl65>45415,13</td>
+  <td class=xl65>5400044378</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>59,1</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45411,77</td>
+  <td class=xl65>45412,82</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45413,42</td>
+  <td class=xl65>45415,32</td>
+  <td class=xl65>6703352546</td>
+  <td class=xl65>2,5</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>58</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45412,36</td>
+  <td class=xl65>45413,41</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45414,81</td>
+  <td class=xl65>45418,71</td>
+  <td class=xl65>7911677155</td>
+  <td class=xl65>5,3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>87,32</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45412,95</td>
+  <td class=xl65>45414</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45416</td>
+  <td class=xl65>45417,2</td>
+  <td class=xl65>7584185244</td>
+  <td class=xl65>3,2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>65,31</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45413,54</td>
+  <td class=xl65>45414,59</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45415,39</td>
+  <td class=xl65>45415,69</td>
+  <td class=xl65>4918584360</td>
+  <td class=xl65>1,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>37,13</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45414,13</td>
+  <td class=xl65>45414,143</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45415,843</td>
+  <td class=xl65>45419,643</td>
+  <td class=xl65>4525577376</td>
+  <td class=xl65>5,5</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>87,78</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45414,72</td>
+  <td class=xl65>45414,733</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45415,833</td>
+  <td class=xl65>45418,233</td>
+  <td class=xl65>3906998861</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>89,75</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45415,31</td>
+  <td class=xl65>45415,323</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45417,123</td>
+  <td class=xl65>45419,923</td>
+  <td class=xl65>6186158606</td>
+  <td class=xl65>4,6</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>74,38</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45415,9</td>
+  <td class=xl65>45415,913</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45416,513</td>
+  <td class=xl65>45418,213</td>
+  <td class=xl65>4329481147</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>55,68</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45416,49</td>
+  <td class=xl65>45416,503</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45417,403</td>
+  <td class=xl65>45418,503</td>
+  <td class=xl65>7725493817</td>
+  <td class=xl65>2</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>59,04</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45417,08</td>
+  <td class=xl65>45417,093</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45417,693</td>
+  <td class=xl65>45419,393</td>
+  <td class=xl65>8439450851</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>55,83</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45417,67</td>
+  <td class=xl65>45417,683</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45419,383</td>
+  <td class=xl65>45422,983</td>
+  <td class=xl65>6963389531</td>
+  <td class=xl65>5,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>88,45</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45418,26</td>
+  <td class=xl65>45418,273</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45418,973</td>
+  <td class=xl65>45422,073</td>
+  <td class=xl65>3116550961</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>67,33</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45418,85</td>
+  <td class=xl65>45418,863</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45419,763</td>
+  <td class=xl65>45420,363</td>
+  <td class=xl65>6633674148</td>
+  <td class=xl65>1,5</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>36,72</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45419,44</td>
+  <td class=xl65>45419,45</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45420,65</td>
+  <td class=xl65>45423,85</td>
+  <td class=xl65>2564576002</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>85,72</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45420,03</td>
+  <td class=xl65>45420,04</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45421,94</td>
+  <td class=xl65>45423,14</td>
+  <td class=xl65>4669164954</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>85,72</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45420,62</td>
+  <td class=xl65>45420,63</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45422,53</td>
+  <td class=xl65>45424,53</td>
+  <td class=xl65>8532368280</td>
+  <td class=xl65>3,9</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>73,32</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45421,21</td>
+  <td class=xl65>45421,22</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45422,62</td>
+  <td class=xl65>45424,22</td>
+  <td class=xl65>1616729999</td>
+  <td class=xl65>3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>57,17</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45421,8</td>
+  <td class=xl65>45421,81</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45422,91</td>
+  <td class=xl65>45424,71</td>
+  <td class=xl65>3813588920</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>59,3</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45422,39</td>
+  <td class=xl65>45422,4</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45423</td>
+  <td class=xl65>45425,3</td>
+  <td class=xl65>9856771531</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>58,68</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45422,98</td>
+  <td class=xl65>45422,99</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>4</td>
+  <td class=xl65>12</td>
+  <td class=xl65>45424,99</td>
+  <td class=xl65>45427,09</td>
+  <td class=xl65>4790394664</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>89,32</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45423,57</td>
+  <td class=xl65>45423,58</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45424,58</td>
+  <td class=xl65>45427,18</td>
+  <td class=xl65>8761984590</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>67,72</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45424,16</td>
+  <td class=xl65>45424,17</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45425,37</td>
+  <td class=xl65>45427,47</td>
+  <td class=xl65>2190806778</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>40</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45424,75</td>
+  <td class=xl65>45425,8</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45427,6</td>
+  <td class=xl65>45431,5</td>
+  <td class=xl65>9591156015</td>
+  <td class=xl65>5,7</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>87,91</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45425,34</td>
+  <td class=xl65>45426,39</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45427,59</td>
+  <td class=xl65>45429,69</td>
+  <td class=xl65>7182950636</td>
+  <td class=xl65>3,3</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>88,79</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45425,93</td>
+  <td class=xl65>45426,98</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45428,48</td>
+  <td class=xl65>45430,38</td>
+  <td class=xl65>5121320077</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>71,93</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45426,52</td>
+  <td class=xl65>45427,57</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45428,07</td>
+  <td class=xl65>45431,57</td>
+  <td class=xl65>6748399299</td>
+  <td class=xl65>4</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>58,64</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45427,11</td>
+  <td class=xl65>45428,16</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45429,26</td>
+  <td class=xl65>45431,06</td>
+  <td class=xl65>7200713835</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>55,03</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45427,7</td>
+  <td class=xl65>45428,75</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45429,95</td>
+  <td class=xl65>45431,25</td>
+  <td class=xl65>7458853300</td>
+  <td class=xl65>2,5</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>58,17</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45428,29</td>
+  <td class=xl65>45429,34</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45430,84</td>
+  <td class=xl65>45435,34</td>
+  <td class=xl65>3323928442</td>
+  <td class=xl65>6</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>86,47</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45428,88</td>
+  <td class=xl65>45429,93</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>2</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45430,83</td>
+  <td class=xl65>45433,73</td>
+  <td class=xl65>3391597569</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>67,77</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45429,47</td>
+  <td class=xl65>45430,52</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45431,52</td>
+  <td class=xl65>45434,22</td>
+  <td class=xl65>2078377162</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>39,83</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45430,06</td>
+  <td class=xl65>45430,073</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45430,973</td>
+  <td class=xl65>45434,173</td>
+  <td class=xl65>6156217953</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>87,72</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45430,65</td>
+  <td class=xl65>45430,663</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45431,463</td>
+  <td class=xl65>45434,663</td>
+  <td class=xl65>7532993300</td>
+  <td class=xl65>4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>88,65</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45431,24</td>
+  <td class=xl65>45431,253</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45432,153</td>
+  <td class=xl65>45435,353</td>
+  <td class=xl65>8963502089</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>74,5</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45431,83</td>
+  <td class=xl65>45431,843</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45433,743</td>
+  <td class=xl65>45435,343</td>
+  <td class=xl65>2186993017</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>57,94</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45432,42</td>
+  <td class=xl65>45432,433</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45434,133</td>
+  <td class=xl65>45434,633</td>
+  <td class=xl65>2238613927</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>59,63</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45433,01</td>
+  <td class=xl65>45433,023</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45433,923</td>
+  <td class=xl65>45436,723</td>
+  <td class=xl65>7803913797</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>55,14</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45433,6</td>
+  <td class=xl65>45433,613</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45434,913</td>
+  <td class=xl65>45437,813</td>
+  <td class=xl65>8828078471</td>
+  <td class=xl65>4,2</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>89,3</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45434,19</td>
+  <td class=xl65>45434,203</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45435,603</td>
+  <td class=xl65>45438,303</td>
+  <td class=xl65>6017929595</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>65,58</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45434,78</td>
+  <td class=xl65>45434,793</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45436,393</td>
+  <td class=xl65>45437,093</td>
+  <td class=xl65>8121424369</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>37,94</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45435,37</td>
+  <td class=xl65>45435,38</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45436,88</td>
+  <td class=xl65>45439,98</td>
+  <td class=xl65>2569283836</td>
+  <td class=xl65>4,6</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>86,31</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45435,96</td>
+  <td class=xl65>45435,97</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45437,97</td>
+  <td class=xl65>45440,07</td>
+  <td class=xl65>4310263364</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>85,21</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45436,55</td>
+  <td class=xl65>45436,56</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45437,66</td>
+  <td class=xl65>45440,96</td>
+  <td class=xl65>3886931689</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>71,81</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45437,14</td>
+  <td class=xl65>45437,15</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45437,85</td>
+  <td class=xl65>45440,55</td>
+  <td class=xl65>1321141504</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>55,54</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45437,73</td>
+  <td class=xl65>45437,74</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45439,04</td>
+  <td class=xl65>45440,14</td>
+  <td class=xl65>5247722517</td>
+  <td class=xl65>2,4</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>57,62</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45438,32</td>
+  <td class=xl65>45438,33</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45439,23</td>
+  <td class=xl65>45440,83</td>
+  <td class=xl65>4882038615</td>
+  <td class=xl65>2,5</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>59,63</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45438,91</td>
+  <td class=xl65>45438,92</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45440,12</td>
+  <td class=xl65>45443,02</td>
+  <td class=xl65>4109359973</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>89,64</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45439,5</td>
+  <td class=xl65>45439,51</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45441,01</td>
+  <td class=xl65>45444,41</td>
+  <td class=xl65>6809316485</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>65,75</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45440,09</td>
+  <td class=xl65>45440,1</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45441,6</td>
+  <td class=xl65>45442,5</td>
+  <td class=xl65>1015372531</td>
+  <td class=xl65>2,4</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>38,51</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45440,68</td>
+  <td class=xl65>45441,73</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45443,03</td>
+  <td class=xl65>45447,63</td>
+  <td class=xl65>2880211490</td>
+  <td class=xl65>5,9</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>88,16</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45441,27</td>
+  <td class=xl65>45442,32</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45443,32</td>
+  <td class=xl65>45447,02</td>
+  <td class=xl65>8077498600</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>89,21</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45441,86</td>
+  <td class=xl65>45442,91</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45444,61</td>
+  <td class=xl65>45447,01</td>
+  <td class=xl65>8751859606</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>74,94</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45442,45</td>
+  <td class=xl65>45443,5</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45445,4</td>
+  <td class=xl65>45447,2</td>
+  <td class=xl65>2645811558</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>57,22</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45443,04</td>
+  <td class=xl65>45444,09</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45445,99</td>
+  <td class=xl65>45446,89</td>
+  <td class=xl65>7565250923</td>
+  <td class=xl65>2,8</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>58,98</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45443,63</td>
+  <td class=xl65>45444,68</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45446,08</td>
+  <td class=xl65>45448,28</td>
+  <td class=xl65>4767777458</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>55,51</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45444,22</td>
+  <td class=xl65>45445,27</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45446,27</td>
+  <td class=xl65>45450,87</td>
+  <td class=xl65>9804320745</td>
+  <td class=xl65>5,6</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>89,92</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45444,81</td>
+  <td class=xl65>45445,86</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45446,96</td>
+  <td class=xl65>45448,96</td>
+  <td class=xl65>7953264706</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>66,93</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45445,4</td>
+  <td class=xl65>45446,45</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45447,05</td>
+  <td class=xl65>45449,95</td>
+  <td class=xl65>3272099077</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>38,42</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45445,99</td>
+  <td class=xl65>45446,003</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45446,703</td>
+  <td class=xl65>45451,603</td>
+  <td class=xl65>5480211122</td>
+  <td class=xl65>5,6</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>85,35</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45446,58</td>
+  <td class=xl65>45446,593</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45448,493</td>
+  <td class=xl65>45450,593</td>
+  <td class=xl65>2247114695</td>
+  <td class=xl65>4</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>89,25</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45447,17</td>
+  <td class=xl65>45447,183</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45448,383</td>
+  <td class=xl65>45451,883</td>
+  <td class=xl65>4119725775</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>72,67</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45447,76</td>
+  <td class=xl65>45447,773</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45448,773</td>
+  <td class=xl65>45449,773</td>
+  <td class=xl65>5848198658</td>
+  <td class=xl65>2</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>55,06</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45448,35</td>
+  <td class=xl65>45448,363</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45450,063</td>
+  <td class=xl65>45452,163</td>
+  <td class=xl65>3235079916</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>57,09</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45448,94</td>
+  <td class=xl65>45448,953</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45450,153</td>
+  <td class=xl65>45452,353</td>
+  <td class=xl65>8012462657</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>59,72</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45449,53</td>
+  <td class=xl65>45449,543</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45450,343</td>
+  <td class=xl65>45454,243</td>
+  <td class=xl65>6687173822</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>85,72</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45450,12</td>
+  <td class=xl65>45450,133</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45451,633</td>
+  <td class=xl65>45454,233</td>
+  <td class=xl65>3319177694</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>67,51</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45450,71</td>
+  <td class=xl65>45450,723</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45451,423</td>
+  <td class=xl65>45454,723</td>
+  <td class=xl65>6214380816</td>
+  <td class=xl65>4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>35,09</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45451,3</td>
+  <td class=xl65>45451,31</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45453,31</td>
+  <td class=xl65>45456,11</td>
+  <td class=xl65>3779729233</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>87,85</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45451,89</td>
+  <td class=xl65>45451,9</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45453,6</td>
+  <td class=xl65>45456,1</td>
+  <td class=xl65>6613926141</td>
+  <td class=xl65>4,2</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>89,31</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45452,48</td>
+  <td class=xl65>45452,49</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45453,39</td>
+  <td class=xl65>45457,39</td>
+  <td class=xl65>3525880860</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>74,72</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45453,07</td>
+  <td class=xl65>45453,08</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45453,98</td>
+  <td class=xl65>45455,38</td>
+  <td class=xl65>6465817605</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>59,04</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45453,66</td>
+  <td class=xl65>45453,67</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45454,57</td>
+  <td class=xl65>45456,57</td>
+  <td class=xl65>4579721494</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>56,31</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45454,25</td>
+  <td class=xl65>45454,26</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45456,26</td>
+  <td class=xl65>45457,46</td>
+  <td class=xl65>7547783515</td>
+  <td class=xl65>3,2</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>58,4</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45454,84</td>
+  <td class=xl65>45454,85</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45456,15</td>
+  <td class=xl65>45460,65</td>
+  <td class=xl65>9580865278</td>
+  <td class=xl65>5,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>85,4</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45455,43</td>
+  <td class=xl65>45455,44</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45455,94</td>
+  <td class=xl65>45458,84</td>
+  <td class=xl65>8060461902</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>66</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45456,02</td>
+  <td class=xl65>45456,03</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45457,43</td>
+  <td class=xl65>45458,13</td>
+  <td class=xl65>6618831502</td>
+  <td class=xl65>2,1</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>39,91</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45456,61</td>
+  <td class=xl65>45457,66</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45459,26</td>
+  <td class=xl65>45462,16</td>
+  <td class=xl65>3152010880</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>86,75</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45457,2</td>
+  <td class=xl65>45458,25</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45459,15</td>
+  <td class=xl65>45462,05</td>
+  <td class=xl65>5396205336</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>89,99</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45457,79</td>
+  <td class=xl65>45458,84</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45460,74</td>
+  <td class=xl65>45463,34</td>
+  <td class=xl65>7665984825</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>74</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45458,38</td>
+  <td class=xl65>45459,43</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45460,93</td>
+  <td class=xl65>45463,13</td>
+  <td class=xl65>9972866973</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>55,59</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45458,97</td>
+  <td class=xl65>45460,02</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45461,12</td>
+  <td class=xl65>45462,22</td>
+  <td class=xl65>5070364241</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>59,88</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45459,56</td>
+  <td class=xl65>45460,61</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45462,51</td>
+  <td class=xl65>45463,51</td>
+  <td class=xl65>2438755503</td>
+  <td class=xl65>2,9</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>55,08</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45460,15</td>
+  <td class=xl65>45461,2</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45462,4</td>
+  <td class=xl65>45465,3</td>
+  <td class=xl65>9273207012</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>85,22</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45460,74</td>
+  <td class=xl65>45461,79</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45462,59</td>
+  <td class=xl65>45466,39</td>
+  <td class=xl65>5330826817</td>
+  <td class=xl65>4,6</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>67,83</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45461,33</td>
+  <td class=xl65>45462,38</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45463,28</td>
+  <td class=xl65>45465,48</td>
+  <td class=xl65>3801915372</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>35,14</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45461,92</td>
+  <td class=xl65>45461,933</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45462,633</td>
+  <td class=xl65>45466,733</td>
+  <td class=xl65>8915231861</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>88,94</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45462,51</td>
+  <td class=xl65>45462,523</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>4</td>
+  <td class=xl65>8</td>
+  <td class=xl65>45464,023</td>
+  <td class=xl65>45466,023</td>
+  <td class=xl65>9084343941</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>87,83</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45463,1</td>
+  <td class=xl65>45463,113</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45464,213</td>
+  <td class=xl65>45466,813</td>
+  <td class=xl65>6404652446</td>
+  <td class=xl65>3,7</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>71,71</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45463,69</td>
+  <td class=xl65>45463,703</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45464,603</td>
+  <td class=xl65>45465,803</td>
+  <td class=xl65>4755410288</td>
+  <td class=xl65>2,1</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>55,94</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45464,28</td>
+  <td class=xl65>45464,293</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>3</td>
+  <td class=xl65>9</td>
+  <td class=xl65>45465,093</td>
+  <td class=xl65>45468,093</td>
+  <td class=xl65>8155576476</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>57,71</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45464,87</td>
+  <td class=xl65>45464,883</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45465,783</td>
+  <td class=xl65>45467,983</td>
+  <td class=xl65>3590185241</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>59,46</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45465,46</td>
+  <td class=xl65>45465,473</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45467,073</td>
+  <td class=xl65>45470,973</td>
+  <td class=xl65>7638917414</td>
+  <td class=xl65>5,5</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>88,2</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45466,05</td>
+  <td class=xl65>45466,063</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45467,963</td>
+  <td class=xl65>45470,163</td>
+  <td class=xl65>3586812072</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>69,14</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45466,64</td>
+  <td class=xl65>45466,653</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45467,553</td>
+  <td class=xl65>45467,853</td>
+  <td class=xl65>6174196371</td>
+  <td class=xl65>1,2</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>38,73</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45467,23</td>
+  <td class=xl65>45467,24</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45468,44</td>
+  <td class=xl65>45472,14</td>
+  <td class=xl65>6955968857</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>88,97</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45467,82</td>
+  <td class=xl65>45467,83</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45468,43</td>
+  <td class=xl65>45470,83</td>
+  <td class=xl65>3390003760</td>
+  <td class=xl65>3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>87,27</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45468,41</td>
+  <td class=xl65>45468,42</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45469,12</td>
+  <td class=xl65>45472,82</td>
+  <td class=xl65>1094668496</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>73,05</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45469</td>
+  <td class=xl65>45469,01</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45470,31</td>
+  <td class=xl65>45473,01</td>
+  <td class=xl65>6504978468</td>
+  <td class=xl65>4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>59,86</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45469,59</td>
+  <td class=xl65>45469,6</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45470,7</td>
+  <td class=xl65>45471,8</td>
+  <td class=xl65>3238795023</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>55,63</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45470,18</td>
+  <td class=xl65>45470,19</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45471,39</td>
+  <td class=xl65>45474,09</td>
+  <td class=xl65>8490675232</td>
+  <td class=xl65>3,9</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>56,89</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45470,77</td>
+  <td class=xl65>45470,78</td>
+  <td class=xl65>931-475</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45472,78</td>
+  <td class=xl65>45475,78</td>
+  <td class=xl65>6660248321</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>88,66</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45471,36</td>
+  <td class=xl65>45471,37</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45472,77</td>
+  <td class=xl65>45474,97</td>
+  <td class=xl65>8537497190</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>66,44</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45471,95</td>
+  <td class=xl65>45471,96</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45472,96</td>
+  <td class=xl65>45473,26</td>
+  <td class=xl65>5244231104</td>
+  <td class=xl65>1,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>36,81</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45472,54</td>
+  <td class=xl65>45473,59</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45474,29</td>
+  <td class=xl65>45478,19</td>
+  <td class=xl65>3379980932</td>
+  <td class=xl65>4,6</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>86,04</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45473,13</td>
+  <td class=xl65>45474,18</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45474,68</td>
+  <td class=xl65>45479,08</td>
+  <td class=xl65>2082726766</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>87,11</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45473,72</td>
+  <td class=xl65>45474,77</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45476,67</td>
+  <td class=xl65>45478,77</td>
+  <td class=xl65>5698407293</td>
+  <td class=xl65>4</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>73,81</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45474,31</td>
+  <td class=xl65>45475,36</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45476,56</td>
+  <td class=xl65>45479,36</td>
+  <td class=xl65>7520898270</td>
+  <td class=xl65>4</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>56,85</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45474,9</td>
+  <td class=xl65>45475,95</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45476,45</td>
+  <td class=xl65>45478,55</td>
+  <td class=xl65>8517218729</td>
+  <td class=xl65>2,6</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>57,55</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45475,49</td>
+  <td class=xl65>45476,54</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45477,34</td>
+  <td class=xl65>45479,34</td>
+  <td class=xl65>2855923000</td>
+  <td class=xl65>2,8</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>59,98</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45476,08</td>
+  <td class=xl65>45477,13</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45478,83</td>
+  <td class=xl65>45482,03</td>
+  <td class=xl65>7294707034</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>89,32</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45476,67</td>
+  <td class=xl65>45477,72</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45478,82</td>
+  <td class=xl65>45482,42</td>
+  <td class=xl65>2063910942</td>
+  <td class=xl65>4,7</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>68,05</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45477,26</td>
+  <td class=xl65>45478,31</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45479,01</td>
+  <td class=xl65>45480,31</td>
+  <td class=xl65>1460878569</td>
+  <td class=xl65>2</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>38,31</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45477,85</td>
+  <td class=xl65>45477,863</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45479,663</td>
+  <td class=xl65>45482,663</td>
+  <td class=xl65>7010831611</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>89,23</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45478,44</td>
+  <td class=xl65>45478,453</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>3</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45479,353</td>
+  <td class=xl65>45483,453</td>
+  <td class=xl65>8228982437</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>88,54</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45479,03</td>
+  <td class=xl65>45479,043</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45480,343</td>
+  <td class=xl65>45483,943</td>
+  <td class=xl65>2459391951</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>70,18</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45479,62</td>
+  <td class=xl65>45479,633</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45480,833</td>
+  <td class=xl65>45481,933</td>
+  <td class=xl65>7397210863</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>58,07</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45480,21</td>
+  <td class=xl65>45480,223</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45481,923</td>
+  <td class=xl65>45483,323</td>
+  <td class=xl65>9577653667</td>
+  <td class=xl65>3,1</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>55,92</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45480,8</td>
+  <td class=xl65>45480,813</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45482,013</td>
+  <td class=xl65>45483,513</td>
+  <td class=xl65>4365524253</td>
+  <td class=xl65>2,7</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>59,48</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45481,39</td>
+  <td class=xl65>45481,403</td>
+  <td class=xl65>548-796</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45482,303</td>
+  <td class=xl65>45486,903</td>
+  <td class=xl65>7444102267</td>
+  <td class=xl65>5,5</td>
+  <td class=xl66>Espírito Santo</td>
+  <td class=xl65>ES</td>
+  <td class=xl65>88,77</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45481,98</td>
+  <td class=xl65>45481,993</td>
+  <td class=xl65>538-640</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45483,193</td>
+  <td class=xl65>45486,993</td>
+  <td class=xl65>4981936264</td>
+  <td class=xl65>5</td>
+  <td class=xl66>Goiás</td>
+  <td class=xl65>GO</td>
+  <td class=xl65>69,31</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45482,57</td>
+  <td class=xl65>45482,583</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45483,283</td>
+  <td class=xl65>45484,883</td>
+  <td class=xl65>6135285885</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>Mato Grosso do Sul</td>
+  <td class=xl65>MS</td>
+  <td class=xl65>37,65</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45483,16</td>
+  <td class=xl65>45483,17</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45484,97</td>
+  <td class=xl65>45487,67</td>
+  <td class=xl65>5989190396</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>86,04</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45483,75</td>
+  <td class=xl65>45483,76</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>3</td>
+  <td class=xl65>6</td>
+  <td class=xl65>45485,56</td>
+  <td class=xl65>45487,26</td>
+  <td class=xl65>6869497991</td>
+  <td class=xl65>3,5</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>85,2</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45484,34</td>
+  <td class=xl65>45484,35</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>3</td>
+  <td class=xl65>6</td>
+  <td class=xl65>45486,35</td>
+  <td class=xl65>45488,65</td>
+  <td class=xl65>2530133203</td>
+  <td class=xl65>4,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>72,84</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45484,93</td>
+  <td class=xl65>45484,94</td>
+  <td class=xl65>116-301</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45486,84</td>
+  <td class=xl65>45487,14</td>
+  <td class=xl65>3108170186</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>59,35</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45485,52</td>
+  <td class=xl65>45485,53</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45486,53</td>
+  <td class=xl65>45487,73</td>
+  <td class=xl65>1118858364</td>
+  <td class=xl65>2,2</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>57,19</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45486,11</td>
+  <td class=xl65>45486,12</td>
+  <td class=xl65>846-437</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45486,92</td>
+  <td class=xl65>45489,72</td>
+  <td class=xl65>5060267249</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>58,36</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45486,7</td>
+  <td class=xl65>45486,71</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45488,61</td>
+  <td class=xl65>45492,31</td>
+  <td class=xl65>3800926705</td>
+  <td class=xl65>5,6</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>89,01</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45487,29</td>
+  <td class=xl65>45487,3</td>
+  <td class=xl65>582-344</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45489,3</td>
+  <td class=xl65>45491,7</td>
+  <td class=xl65>1171722821</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>69,32</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45487,88</td>
+  <td class=xl65>45487,89</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45488,89</td>
+  <td class=xl65>45489,19</td>
+  <td class=xl65>7279393508</td>
+  <td class=xl65>1,3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>36,66</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45488,47</td>
+  <td class=xl65>45489,52</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45491,22</td>
+  <td class=xl65>45493,62</td>
+  <td class=xl65>4314116713</td>
+  <td class=xl65>4,1</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>85,95</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45489,06</td>
+  <td class=xl65>45490,11</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45491,81</td>
+  <td class=xl65>45494,61</td>
+  <td class=xl65>4675680743</td>
+  <td class=xl65>4,5</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>85,9</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45489,65</td>
+  <td class=xl65>45490,7</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>4</td>
+  <td class=xl65>4</td>
+  <td class=xl65>45492,4</td>
+  <td class=xl65>45494,6</td>
+  <td class=xl65>5770364585</td>
+  <td class=xl65>3,9</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>74,31</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45490,24</td>
+  <td class=xl65>45491,29</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45492,19</td>
+  <td class=xl65>45494,89</td>
+  <td class=xl65>9619153676</td>
+  <td class=xl65>3,6</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>56,79</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45490,83</td>
+  <td class=xl65>45491,88</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45492,68</td>
+  <td class=xl65>45494,28</td>
+  <td class=xl65>2859116931</td>
+  <td class=xl65>2,4</td>
+  <td class=xl66>Minas Gerais</td>
+  <td class=xl65>MG</td>
+  <td class=xl65>56,29</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45491,42</td>
+  <td class=xl65>45492,47</td>
+  <td class=xl65>442-164</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45494,37</td>
+  <td class=xl65>45496,47</td>
+  <td class=xl65>9868546809</td>
+  <td class=xl65>4</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>58,64</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45492,01</td>
+  <td class=xl65>45493,06</td>
+  <td class=xl65>914-156</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45495,06</td>
+  <td class=xl65>45498,36</td>
+  <td class=xl65>8038525556</td>
+  <td class=xl65>5,3</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>88,4</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45492,6</td>
+  <td class=xl65>45493,65</td>
+  <td class=xl65>101-233</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45494,25</td>
+  <td class=xl65>45498,55</td>
+  <td class=xl65>7521812662</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>65,67</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45493,19</td>
+  <td class=xl65>45494,24</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>5</td>
+  <td class=xl65>5</td>
+  <td class=xl65>45496,04</td>
+  <td class=xl65>45498,04</td>
+  <td class=xl65>6669715067</td>
+  <td class=xl65>3,8</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>39,84</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45493,78</td>
+  <td class=xl65>45493,793</td>
+  <td class=xl65>518-468</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45494,293</td>
+  <td class=xl65>45499,693</td>
+  <td class=xl65>4776494176</td>
+  <td class=xl65>5,9</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>86,93</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45494,37</td>
+  <td class=xl65>45494,383</td>
+  <td class=xl65>525-405</td>
+  <td class=xl65>1</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45495,883</td>
+  <td class=xl65>45499,283</td>
+  <td class=xl65>6367767247</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>87,97</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45494,96</td>
+  <td class=xl65>45494,973</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>2</td>
+  <td class=xl65>2</td>
+  <td class=xl65>45496,073</td>
+  <td class=xl65>45499,773</td>
+  <td class=xl65>2167793740</td>
+  <td class=xl65>4,8</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>72,01</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45495,55</td>
+  <td class=xl65>45495,563</td>
+  <td class=xl65>561-296</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45496,863</td>
+  <td class=xl65>45498,963</td>
+  <td class=xl65>4272769088</td>
+  <td class=xl65>3,4</td>
+  <td class=xl66>Paraná</td>
+  <td class=xl65>PR</td>
+  <td class=xl65>57,18</td>
+  <td class=xl66>Pix</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45496,14</td>
+  <td class=xl65>45496,153</td>
+  <td class=xl65>383-782</td>
+  <td class=xl65>1</td>
+  <td class=xl65>3</td>
+  <td class=xl65>45496,653</td>
+  <td class=xl65>45498,153</td>
+  <td class=xl65>9492066815</td>
+  <td class=xl65>2</td>
+  <td class=xl66>Rio de Janeiro</td>
+  <td class=xl65>RJ</td>
+  <td class=xl65>58,43</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45496,73</td>
+  <td class=xl65>45496,743</td>
+  <td class=xl65>980-146</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45497,343</td>
+  <td class=xl65>45499,043</td>
+  <td class=xl65>2299261339</td>
+  <td class=xl65>2,3</td>
+  <td class=xl66>São Paulo</td>
+  <td class=xl65>SP</td>
+  <td class=xl65>55,5</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45497,32</td>
+  <td class=xl65>45497,333</td>
+  <td class=xl65>320-125</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45499,133</td>
+  <td class=xl65>45501,733</td>
+  <td class=xl65>1710488138</td>
+  <td class=xl65>4,4</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>87,49</td>
+  <td class=xl66>Boleto</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45497,91</td>
+  <td class=xl65>45497,923</td>
+  <td class=xl65>554-801</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45499,323</td>
+  <td class=xl65>45502,823</td>
+  <td class=xl65>4039451186</td>
+  <td class=xl65>4,9</td>
+  <td class=xl66>Santa Catarina</td>
+  <td class=xl65>SC</td>
+  <td class=xl65>68,48</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl65 style='height:15.0pt'>45498,5</td>
+  <td class=xl65>45498,513</td>
+  <td class=xl65>960-341</td>
+  <td class=xl65>1</td>
+  <td class=xl65>1</td>
+  <td class=xl65>45499,913</td>
+  <td class=xl65>45501,213</td>
+  <td class=xl65>8133161493</td>
+  <td class=xl65>2,7</td>
+  <td class=xl66>Rio Grande do Sul</td>
+  <td class=xl65>RS</td>
+  <td class=xl65>35,9</td>
+  <td class=xl66>Cart&amp;a0</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=96 style='width:72pt'></td>
+  <td width=104 style='width:78pt'></td>
+  <td width=100 style='width:75pt'></td>
+  <td width=90 style='width:68pt'></td>
+  <td width=83 style='width:62pt'></td>
+  <td width=116 style='width:87pt'></td>
+  <td width=106 style='width:80pt'></td>
+  <td width=80 style='width:60pt'></td>
+  <td width=101 style='width:76pt'></td>
+  <td width=127 style='width:95pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=92 style='width:69pt'></td>
+  <td width=143 style='width:107pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+</body>
+
+</html>
